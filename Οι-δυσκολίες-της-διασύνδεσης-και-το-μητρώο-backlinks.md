@@ -42,7 +42,7 @@ sindice.com<sup>[11]</sup> (πλέον εκτός λειτουργίας) μετ
 backlinks των δεδομένων του. Πάνω στο οποίο μπορούν να υλοποιηθούν αντίστοιχες
 υπηρεσίες.</p>
 
-<p><img src="http://localhost:8080/registry-architecture.png" alt="" style="max-width:100%;">
+<p><img src="http://paper.paulpoulakis.eu/registry-architecture.png" alt="" style="max-width:100%;">
 <br><sub>Εικόνα 2. Η αρχιτεκτονική του μητρώου backlinks, πηγή [9].</sub></p>
 
 <p>Το μητρώο backlinks που περιγράφεται εκτενώς στο [9] είναι σχεδιασμένο για να λειτουργεί
@@ -52,7 +52,7 @@ sparql) για κάθε οντότητα που ανήκει στα σημασι
 ενημέρωση των δεδομένων βασίζεται στη αποστολή ειδικών μηνυμάτων κατά την
 εισαγωγή σημασιολογικών δεδομένων από απομακρυσμένους παρόχους.</p>
 
-<p><img src="http://localhost:8080/registry-update-mechanism.png" alt="" style="max-width:100%;">
+<p><img src="http://paper.paulpoulakis.eu/registry-update-mechanism.png" alt="" style="max-width:100%;">
 <br><sub>Εικόνα 3. Ο μηχανισμός ανανέωσης του μητρώου backlinks, πηγή [9].</sub></p>
 
 <p>Παράδειγμα</p>
